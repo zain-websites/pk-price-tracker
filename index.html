@@ -72,11 +72,11 @@ footer h4{color:#fff;margin-bottom:14px}footer a{display:block;color:#cbd5e1;tex
 nav.links{display:none;position:absolute;top:68px;left:4vw;right:4vw;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;flex-direction:column;gap:14px;box-shadow:0 24px 50px rgba(0,0,0,.15)}
 nav.links.open{display:flex}.burger{display:block}.cta-band{padding:36px 22px}section{padding:52px 0}.two{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head>
+.network{padding:54px 0;background:#f8fafc}.network h2{font-size:clamp(26px,4vw,38px);margin-bottom:12px}.network p{color:#475569;max-width:760px}.link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:24px}.link-card{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px;color:#0f172a;text-decoration:none;font-weight:700}.link-card span{display:block;color:#64748b;font-size:14px;font-weight:500;margin-top:6px}.link-card:hover{border-color:var(--brand,#2563eb);transform:translateY(-2px)}</style></head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#"><span class="mark">₨</span>Petrol Gold <em>Price</em></a>
-<nav class="links" id="links"><a href="#features">Features</a><a href="#how">Kaise Kaam Karta Hai</a><a href="#tool">Free Tool</a><a href="#faq">Sawal Jawab</a></nav>
+<nav class="links" id="links"><a href="#features">Features</a><a href="#how">Kaise Kaam Karta Hai</a><a href="#tool">Free Tool</a><a href="#faq">Sawal Jawab</a><a href="#official-links">Official Links</a></nav>
 <button class="burger" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
 </div></header>
 
@@ -108,8 +108,8 @@ nav.links.open{display:flex}.burger{display:block}.cta-band{padding:36px 22px}se
 <div><p class="kicker">Free Tool</p><h2>Qeemat ka farq calculator</h2><p class="sub">Purani aur nayi qeemat likhein — Petrol Gold Price per unit farq, total asar aur percent change bata dega.</p>
 <ul class="check"><li>Percent change bhi sath</li><li>Mahine ka asar bhi calculate</li><li>Koi signup nahi</li></ul></div>
 <div class="panel"><label for="i">Cheez</label><select id="i"><option>Petrol (litre)</option><option>Diesel (litre)</option><option>Gold (tola)</option><option>Dollar (USD)</option><option>Solar Panel (watt)</option><option>Lithium Battery (kWh)</option></select>
-<div class="two"><div><label for="old">Kal ki qeemat (PKR)</label><input id="old" type="number" value="276"></div>
-<div><label for="new">Aaj ki qeemat (PKR)</label><input id="new" type="number" value="283"></div></div>
+<div class="two"><div><label for="old">Kal ki qeemat (PKR)</label><input id="old" type="number" placeholder="Masalan 305"></div>
+<div><label for="new">Aaj ki qeemat (PKR)</label><input id="new" type="number" placeholder="Masalan 306"></div></div>
 <div class="two"><div><label for="q">Quantity</label><input id="q" type="number" value="40"></div>
 <div><label for="times">Mahine mein kitni dafa</label><input id="times" type="number" value="4"></div></div>
 <p style="margin-top:20px"><button class="btn" onclick="calc()">Farq calculate karein</button></p>
@@ -123,6 +123,7 @@ nav.links.open{display:flex}.burger{display:block}.cta-band{padding:36px 22px}se
 <h2>Khareedne se pehle hisaab zaroor lagayein</h2><p>Calculator free hai — doston aur ghar walon ko bhi bhejein taake sab sahi faisla karein.</p>
 <a class="btn" href="#tool">Calculator use karein</a></div></div></section>
 
+<section class="network" id="official-links"><div class="wrap"><p class="kicker">Official + Related Guides</p><h2>Official source aur baqi Pakistan guides</h2><p>Ye independent Roman Urdu guide hai. Apply, qeemat, dates aur eligibility ki final maloomat hamesha official source se confirm karein.</p><div class="link-grid"><a class="link-card" href="https://www.ogra.org.pk/" target="_blank" rel="noopener noreferrer">OGRA official<span>Official source — final maloomat yahan confirm karein ↗</span></a><a class="link-card" href="https://www.sbp.org.pk/" target="_blank" rel="noopener noreferrer">State Bank of Pakistan official<span>Official source — final maloomat yahan confirm karein ↗</span></a><a class="link-card" href="https://zain-websites.github.io/pk-ai-services/">AI Services Pakistan<span>Roman Urdu guide kholein →</span></a><a class="link-card" href="https://zain-websites.github.io/pk-solar-guide/">Solar Scheme Pakistan<span>Roman Urdu guide kholein →</span></a><a class="link-card" href="https://zain-websites.github.io/pk-govt-help/">8171 Bill Check<span>Roman Urdu guide kholein →</span></a><a class="link-card" href="https://zain-websites.github.io/pk-pma-alerts/">PMA Long Course<span>Roman Urdu guide kholein →</span></a></div></div></section>
 <footer><div class="wrap"><div class="foot">
 <div><a class="logo" style="color:#fff" href="#"><span class="mark">₨</span>Petrol Gold <em>Price</em></a>
 <p style="margin-top:14px;font-size:15px">Pakistan ki roz badalne wali qeematein aur un ka asar — asaan Roman Urdu hisaab ke sath.</p></div>
